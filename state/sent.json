@@ -252,6 +252,10 @@
     "postmill-ai/postmill-app": {
       "status": "sent",
       "at": "2026-11-30T04:32:03.868575+00:00"
+    },
+    "open-strategy-partners/osp_marketing_tools": {
+      "status": "reserved",
+      "at": "2026-11-30T04:32:04.712087+00:00"
     }
   }
 }
