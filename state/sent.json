@@ -304,6 +304,10 @@
     "wei-shaw/sub2api": {
       "status": "sent",
       "at": "2026-12-08T08:37:14.595747+00:00"
+    },
+    "langfuse/langfuse": {
+      "status": "reserved",
+      "at": "2026-12-08T08:37:16.167564+00:00"
     }
   }
 }
