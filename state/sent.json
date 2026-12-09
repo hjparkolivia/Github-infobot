@@ -308,6 +308,10 @@
     "langfuse/langfuse": {
       "status": "sent",
       "at": "2026-12-08T08:37:18.091003+00:00"
+    },
+    "guillaumemeyer/watermarks-remover": {
+      "status": "reserved",
+      "at": "2026-12-09T07:58:13.943823+00:00"
     }
   }
 }
