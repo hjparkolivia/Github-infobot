@@ -340,6 +340,10 @@
     "showlab/tune-a-video": {
       "status": "sent",
       "at": "2026-12-12T12:30:40.571381+00:00"
+    },
+    "voltagent/claude-code-skills": {
+      "status": "reserved",
+      "at": "2026-12-13T10:18:59.174760+00:00"
     }
   }
 }
