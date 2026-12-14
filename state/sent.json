@@ -352,6 +352,10 @@
     "sandai-org/magi-1": {
       "status": "sent",
       "at": "2026-12-14T11:00:53.108621+00:00"
+    },
+    "ali-vilab/vgen": {
+      "status": "reserved",
+      "at": "2026-12-14T11:00:54.366022+00:00"
     }
   }
 }
