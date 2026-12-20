@@ -400,6 +400,10 @@
     "tencent/mimicmotion": {
       "status": "sent",
       "at": "2026-12-20T02:24:05.180449+00:00"
+    },
+    "vita-epfl/stable-video-infinity": {
+      "status": "reserved",
+      "at": "2026-12-20T02:24:06.244998+00:00"
     }
   }
 }
