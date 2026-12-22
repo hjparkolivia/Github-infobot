@@ -420,6 +420,10 @@
     "showlab/paper2video": {
       "status": "sent",
       "at": "2026-12-22T04:15:02.720340+00:00"
+    },
+    "notifuse/notifuse": {
+      "status": "reserved",
+      "at": "2026-12-22T04:15:03.728278+00:00"
     }
   }
 }
