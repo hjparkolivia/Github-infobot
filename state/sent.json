@@ -432,6 +432,10 @@
     "leoyeai/agent-master-skills": {
       "status": "sent",
       "at": "2026-12-23T03:40:24.113475+00:00"
+    },
+    "mettle/sendportal": {
+      "status": "reserved",
+      "at": "2026-12-23T03:40:25.208948+00:00"
     }
   }
 }
