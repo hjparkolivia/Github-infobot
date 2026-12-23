@@ -436,6 +436,10 @@
     "mettle/sendportal": {
       "status": "sent",
       "at": "2026-12-23T03:40:27.245279+00:00"
+    },
+    "annayal-consumerxai/prod-farm-ios-core": {
+      "status": "reserved",
+      "at": "2026-12-23T03:40:28.460296+00:00"
     }
   }
 }
