@@ -460,6 +460,10 @@
     "huytieu/cog-second-brain": {
       "status": "sent",
       "at": "2026-12-25T03:24:22.374617+00:00"
+    },
+    "openshot/libopenshot": {
+      "status": "reserved",
+      "at": "2026-12-25T03:24:23.551031+00:00"
     }
   }
 }
