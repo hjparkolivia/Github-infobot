@@ -484,6 +484,10 @@
     "chatbotxio/chatbotx": {
       "status": "sent",
       "at": "2026-12-27T02:52:28.305304+00:00"
+    },
+    "wenhaochai/stablevideo": {
+      "status": "reserved",
+      "at": "2026-12-27T02:52:29.290781+00:00"
     }
   }
 }
