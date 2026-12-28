@@ -1,7 +1,9 @@
 {
   "version": 1,
   "day": "2026-12-28",
-  "status": "running",
+  "status": "completed",
   "run_id": "52215842929",
-  "started_at": "2026-12-28T12:18:55.751528+09:00"
+  "started_at": "2026-12-28T12:18:55.751528+09:00",
+  "completed_at": "2026-12-28T12:20:21.446650+09:00",
+  "exit_code": 0
 }
