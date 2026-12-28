@@ -492,6 +492,10 @@
     "borghei/claude-skills": {
       "status": "sent",
       "at": "2026-12-28T03:20:13.901128+00:00"
+    },
+    "warmbly/warmbly": {
+      "status": "reserved",
+      "at": "2026-12-28T03:20:14.903113+00:00"
     }
   }
 }
