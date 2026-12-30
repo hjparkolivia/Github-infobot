@@ -516,6 +516,10 @@
     "mikiarlo3/ai-copywriter": {
       "status": "sent",
       "at": "2026-12-30T03:45:19.011672+00:00"
+    },
+    "devoncrawford/video-editing-automation": {
+      "status": "reserved",
+      "at": "2026-12-30T03:45:20.101077+00:00"
     }
   }
 }
