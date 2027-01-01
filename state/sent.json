@@ -536,6 +536,10 @@
     "etro-js/etro": {
       "status": "sent",
       "at": "2026-12-31T03:54:29.725509+00:00"
+    },
+    "githubdaily/githubdaily": {
+      "status": "reserved",
+      "at": "2027-01-01T04:03:09.963508+00:00"
     }
   }
 }
